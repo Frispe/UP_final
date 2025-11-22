@@ -1,0 +1,182 @@
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.register-content {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.register-form-cont {
+    padding: 50px 40px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="light"] .register-form-cont {
+    background: #003023;
+    color: #F6FEF9;
+}
+
+[data-theme="dark"] .register-form-cont {
+    background: #83C441;
+    color: #003023;
+}
+
+.register-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+[data-theme="light"] .form-group label {
+    color: #F6FEF9;
+}
+
+[data-theme="dark"] .form-group label {
+    color: #003023;
+}
+
+.form-group input {
+    padding: 15px 20px;
+    border: 3px solid;
+    border-radius: 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+[data-theme="light"] .form-group input {
+    border-color: #83C441;
+    background-color: #F6FEF9;
+    color: #003023;
+}
+
+[data-theme="dark"] .form-group input {
+    border-color: #003023;
+    background-color: #003023;
+    color: #F6FEF9;
+}
+
+.form-group input:focus {
+    outline: none;
+}
+
+[data-theme="light"] .form-group input:focus {
+    border-color: #83C441;
+    background-color: #F6FEF9;
+}
+
+[data-theme="dark"] .form-group input:focus {
+    border-color: #F6FEF9;
+    background-color: #F6FEF9;
+    color: #003023;
+}
+
+.field-error {
+    color: #dc3545;
+    font-size: 0.85rem;
+    margin-top: -5px;
+}
+
+.register-btn {
+    border: 3px solid;
+    padding: 15px 30px;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+[data-theme="light"] .register-btn {
+    background-color: #83C441;
+    border-color: #83C441;
+    color: #003023;
+}
+
+[data-theme="dark"] .register-btn {
+    background-color: #003023;
+    border-color: #003023;
+    color: #F6FEF9;
+}
+
+.register-btn:hover:not(:disabled) {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.register-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error-message {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 2px solid #dc3545;
+    font-size: 0.95rem;
+    text-align: center;
+    margin-top: -10px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+[data-theme="light"] .login-link {
+    color: #F6FEF9;
+}
+
+[data-theme="dark"] .login-link {
+    color: #003023;
+}
+
+.link-button {
+    background: none;
+    border: none;
+    color: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: inherit;
+    padding: 0;
+    margin-left: 5px;
+}
+
+.link-button:hover {
+    opacity: 0.8;
+}
+

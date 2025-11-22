@@ -1,0 +1,11 @@
+.app {
+    min-height: 100vh;
+    background-color: var(--app-bg);
+    color: var(--app-text);
+}
+
+#root {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}

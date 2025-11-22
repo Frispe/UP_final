@@ -1,0 +1,15 @@
+.footer {
+    background-color: var(--navbar-bg);
+    color: var(--navbar-text);
+    padding: 30px 20px;
+    text-align: center;
+    width: 100%;
+    margin-top: auto;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+

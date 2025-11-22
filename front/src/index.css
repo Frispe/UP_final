@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    --color-light-bg: #F6FEF9;
+    --color-accent: #83C441;
+    --color-dark: #003023;
+
+    --bg-color: var(--color-light-bg);
+    --text-color: var(--color-dark);
+    --primary-color: var(--color-dark);
+    --secondary-color: var(--color-light-bg);
+    --card-bg: var(--color-light-bg);
+    --card-text: var(--color-dark);
+    --card-border: var(--color-accent);
+    --navbar-bg: var(--color-accent);
+    --navbar-text: var(--color-dark);
+    --navbar-hover: rgba(0, 48, 35, 0.1);
+    --app-bg: var(--color-light-bg);
+    --app-text: var(--color-dark);
+}
+
+[data-theme="dark"] {
+    --bg-color: var(--color-dark);
+    --text-color: var(--color-light-bg);
+    --primary-color: var(--color-light-bg);
+    --secondary-color: var(--color-dark);
+    --card-bg: var(--color-dark);
+    --card-text: var(--color-light-bg);
+    --card-border: var(--color-accent);
+    --navbar-bg: var(--color-dark);
+    --navbar-text: var(--color-light-bg);
+    --navbar-hover: rgba(131, 196, 65, 0.2);
+    --app-bg: var(--color-dark);
+    --app-text: var(--color-light-bg);
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
